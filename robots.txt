@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rojinsalmani.github.io/sitemap.xml
